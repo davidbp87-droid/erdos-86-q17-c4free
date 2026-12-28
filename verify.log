@@ -1,0 +1,15 @@
+edges=682259 squares=4456448 square_edge_hist=[0, 1226600, 0, 3229848, 0] C4_squares=0
+control all-ones edges=589824 (must differ from 682259)
+control planted-C4 square edge count=4 (must be 4, detected)
+control tampered spin edges=682256 (must differ)
+VERIFY PASS
+edges=674688 squares=4456448 square_edge_hist=[0, 1287168, 0, 3169280, 0] C4_squares=0
+control all-ones edges=589824 (must differ from 674688)
+control planted-C4 square edge count=4 (must be 4, detected)
+control tampered spin edges=674683 (must differ)
+VERIFY PASS
+edges=682259 expected=682259
+pairs_with_2plus_common_neighbours=0
+control K4 common neighbours=2 (must be 2)
+VERIFY2 PASS
+ALL PASS
